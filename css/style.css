@@ -180,3 +180,5 @@ body{overflow-x:hidden}
 .win-name{display:block;font:700 12.5px Inter;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:6px}
 .win-user{display:block;font:400 10px Inter;color:#7E7E7E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
 .tmeta i{animation:none!important}
+.more{display:block;margin:4px auto 6px;background:#2F6BFF;color:#fff;border:0;border-radius:99px;font:700 12.5px Inter;padding:11px 26px;cursor:pointer}
+.more:hover{background:#3D78FF}
