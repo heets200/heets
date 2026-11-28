@@ -134,3 +134,18 @@ svg{width:16px;height:16px;fill:none;stroke:currentcolor;stroke-width:1.7;stroke
 .tc-f{position:relative;z-index:2;font:400 8.5px Inter;color:#7E7E7E}
 .tc-cd{position:relative;z-index:2;font:700 11px Inter;color:#C9C9C9;letter-spacing:.14em}
 body{overflow-x:hidden}
+
+/* ---------- курсы ---------- */
+.rates{position:relative;width:168px;height:58px;margin:4px 0 10px;border-radius:10px;overflow:hidden}
+.rates-track{display:flex;transition:transform .45s ease}
+.rate{flex:0 0 168px;box-sizing:border-box;padding:9px 11px;border-radius:10px;border:1px solid #232329;background:linear-gradient(120deg,#1B1B22,#141418 60%)}
+.rate-top{display:flex;align-items:center;gap:7px}
+.ric{width:18px;height:18px;border-radius:99px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);font:800 10px Inter}
+.ric svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.rate-top b{font:600 11.5px Inter;color:#EDEDED}
+.rtk{font:500 9.5px Inter;color:#6E6E76}
+.rate-bot{display:flex;align-items:center;gap:7px;margin-top:3px}
+.rp{font:800 15px/1 Inter;letter-spacing:-.02em}
+.rch{font:700 9.5px Inter;padding:2px 6px;border-radius:5px}
+.rch.up{background:rgba(22,192,92,.16);color:#2ED873}
+.rch.dn{background:rgba(233,64,87,.16);color:#FF5C74}
