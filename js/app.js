@@ -79,8 +79,8 @@ if(_wt2){
       },510);
     }
   };
-  let _wtm=setInterval(_nx,3200);
+  let _wtm=setInterval(_nx,1600);
   const _wb=document.getElementById('wins');
   _wb.onmouseenter=()=>clearInterval(_wtm);
-  _wb.onmouseleave=()=>{_wtm=setInterval(_nx,3200)};
+  _wb.onmouseleave=()=>{_wtm=setInterval(_nx,1600)};
 }

@@ -160,3 +160,4 @@ body{overflow-x:hidden}
 .win-sum{display:inline-block;background:#16C05C;color:#04180C;font:800 10.5px Inter;padding:3px 8px;border-radius:6px}
 .win-name{display:block;font:700 12.5px Inter;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:6px}
 .win-user{display:block;font:400 10px Inter;color:#7E7E7E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.tmeta i{animation:none!important}
