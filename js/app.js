@@ -45,3 +45,42 @@ if(_rt){
   _box.onmouseenter=()=>clearInterval(_tm);
   _box.onmouseleave=()=>{_tm=setInterval(_go,3200)};
 }
+const WINS=[
+  {i:'img/t1.png',n:'Coin Win',s:'$ 46.33',u:'m********@gmail.c...'},
+  {i:'img/t2.png',n:'Wild Bounty',s:'$ 218.90',u:'k*******@ya.ru...'},
+  {i:'img/t3.png',n:'Sugar Rush',s:'$ 12.40',u:'s*********@mail.r...'},
+  {i:'img/t5.png',n:'Lucky Bro',s:'$ 640.00',u:'a****@gmail.c...'},
+  {i:'img/t6.png',n:'Gates of Olympus',s:'$ 97.15',u:'d**********@bk.r...'},
+  {i:'img/t7.png',n:'Buffalo King',s:'$ 33.80',u:'v******@gmail.c...'},
+  {i:'img/t8.png',n:'Big Bass',s:'$ 1,204.60',u:'p********@ya.ru...'},
+  {i:'img/t9.png',n:'Aviator',s:'$ 76.05',u:'n*******@gmail.c...'},
+  {i:'img/t11.png',n:'Dog House',s:'$ 402.30',u:'e*********@mail.r...'},
+  {i:'img/t13.png',n:'Sweet Bonanza',s:'$ 18.75',u:'r****@gmail.c...'}
+];
+const _wt2=document.getElementById('winsTrack');
+if(_wt2){
+  const _mk2=w=>`<div class="win"><div class="win-art"><img src="${w.i}" alt=""></div><div class="win-body"><span class="win-sum">${w.s}</span><span class="win-name">${w.n}</span><span class="win-user">${w.u}</span></div></div>`;
+  _wt2.innerHTML=[...WINS,...WINS].map(_mk2).join('');
+  const _st=242;
+  let _j=0,_lk=false;
+  const _nx=()=>{
+    if(_lk) return;
+    _j++;
+    _wt2.style.transform=`translateX(-${_j*_st}px)`;
+    if(_j===WINS.length){
+      _lk=true;
+      setTimeout(()=>{
+        _wt2.style.transition='none';
+        _j=0;
+        _wt2.style.transform='translateX(0)';
+        void _wt2.offsetWidth;
+        _wt2.style.transition='';
+        _lk=false;
+      },510);
+    }
+  };
+  let _wtm=setInterval(_nx,3200);
+  const _wb=document.getElementById('wins');
+  _wb.onmouseenter=()=>clearInterval(_wtm);
+  _wb.onmouseleave=()=>{_wtm=setInterval(_nx,3200)};
+}

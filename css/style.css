@@ -149,3 +149,14 @@ body{overflow-x:hidden}
 .rch{font:700 9.5px Inter;padding:2px 6px;border-radius:5px}
 .rch.up{background:rgba(22,192,92,.16);color:#2ED873}
 .rch.dn{background:rgba(233,64,87,.16);color:#FF5C74}
+.online{display:flex;align-items:center;gap:6px;font:500 11px Inter;color:#7E7E7E}
+.online i{width:6px;height:6px;border-radius:99px;background:#16C05C;animation:pl 1.4s infinite}
+.wins{overflow:hidden;margin-top:2px}
+.wins-track{display:flex;gap:12px;transition:transform .5s ease}
+.win{flex:0 0 230px;box-sizing:border-box;display:flex;align-items:center;gap:11px;padding:10px;border-radius:12px;border:1px solid #232329;background:#161616}
+.win-art{width:68px;height:68px;flex:0 0 68px;border-radius:10px;overflow:hidden;background:#1D1D1D}
+.win-art img{width:100%;height:100%;object-fit:cover}
+.win-body{min-width:0}
+.win-sum{display:inline-block;background:#16C05C;color:#04180C;font:800 10.5px Inter;padding:3px 8px;border-radius:6px}
+.win-name{display:block;font:700 12.5px Inter;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:6px}
+.win-user{display:block;font:400 10px Inter;color:#7E7E7E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
