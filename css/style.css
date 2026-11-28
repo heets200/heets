@@ -136,7 +136,7 @@ svg{width:16px;height:16px;fill:none;stroke:currentcolor;stroke-width:1.7;stroke
 body{overflow-x:hidden}
 
 /* ---------- курсы ---------- */
-.rates{position:relative;width:168px;height:58px;margin:4px 0 10px;border-radius:10px;overflow:hidden}
+.rates{position:relative;width:212px;height:60px;margin:4px 0 10px;overflow:hidden}
 .rates-track{display:flex;gap:8px;transition:transform .45s ease}
 .rate{flex:0 0 168px;box-sizing:border-box;padding:9px 11px;border-radius:10px;border:1px solid #232329;background:linear-gradient(120deg,#1B1B22,#141418 60%)}
 .rate-top{display:flex;align-items:center;gap:7px}
