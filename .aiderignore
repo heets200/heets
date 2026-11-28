@@ -1,0 +1,9 @@
+img/
+.git/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.ico
+ref/
