@@ -20,9 +20,26 @@ const RATES=[
 ];
 const _rt=document.getElementById('ratesTrack');
 if(_rt){
-  _rt.innerHTML=RATES.map(r=>`<div class="rate"><div class="rate-top"><img class="ric" src="${r.i}" alt="${r.t}" loading="lazy"><b>${r.n}</b><span class="rtk">${r.t}</span></div><div class="rate-bot"><span class="rp">${r.p}</span><span class="rch ${r.c[0]==='-'?'dn':'up'}">${r.c}</span></div></div>`).join('');
-  let _i=0;
-  const _go=()=>{_i=(_i+1)%RATES.length;_rt.style.transform=`translateX(-${_i*176}px)`;};
+  const _mk=r=>`<div class="rate"><div class="rate-top"><img class="ric" src="${r.i}" alt="${r.t}" loading="lazy"><b>${r.n}</b><span class="rtk">${r.t}</span></div><div class="rate-bot"><span class="rp">${r.p}</span><span class="rch ${r.c[0]==='-'?'dn':'up'}">${r.c}</span></div></div>`;
+  _rt.innerHTML=[...RATES,...RATES].map(_mk).join('');
+  const _step=176;
+  let _i=0,_lock=false;
+  const _go=()=>{
+    if(_lock) return;
+    _i++;
+    _rt.style.transform=`translateX(-${_i*_step}px)`;
+    if(_i===RATES.length){
+      _lock=true;
+      setTimeout(()=>{
+        _rt.style.transition='none';
+        _i=0;
+        _rt.style.transform='translateX(0)';
+        void _rt.offsetWidth;
+        _rt.style.transition='';
+        _lock=false;
+      },460);
+    }
+  };
   let _tm=setInterval(_go,3200);
   const _box=document.getElementById('rates');
   _box.onmouseenter=()=>clearInterval(_tm);
